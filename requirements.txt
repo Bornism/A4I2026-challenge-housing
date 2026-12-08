@@ -1,0 +1,6 @@
+google-adk
+google-cloud-bigquery
+google-auth
+pydantic>=2
+mcp
+mcp
